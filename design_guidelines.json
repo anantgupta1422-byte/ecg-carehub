@@ -1,0 +1,170 @@
+{
+  "theme": "dark_primary_with_light_clinical_mode",
+  "archetype": "clinical_telemetry_precision",
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#0B111A",
+        "on_bg": "#F0F6FC",
+        "on_bg_muted": "#8B949E",
+        "roles": {
+          "link": "#58A6FF",
+          "error": "#F85149",
+          "success": "#3FB950",
+          "warning": "#D29922",
+          "vital_ecg": "#00F2FE",
+          "vital_pulse": "#10B981",
+          "lead_accent": "#38BDF8"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#121D2B",
+        "on_bg": "#F0F6FC",
+        "on_bg_muted": "#8B949E",
+        "roles": {
+          "border": "#213248",
+          "hover": "#1C2B3E"
+        }
+      },
+      {
+        "name": "card_monitor",
+        "kind": "solid",
+        "bg": "#070E18",
+        "on_bg": "#38BDF8",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "grid_line": "#112235",
+          "sweep_glow": "#00F2FE"
+        }
+      },
+      {
+        "name": "badge_simulated",
+        "kind": "solid",
+        "bg": "#451A03",
+        "on_bg": "#FDBA74",
+        "on_bg_muted": "#FB923C"
+      },
+      {
+        "name": "badge_hardware",
+        "kind": "solid",
+        "bg": "#064E3B",
+        "on_bg": "#6EE7B7",
+        "on_bg_muted": "#34D399"
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569"
+      }
+    ],
+    "accent": "#0284C7",
+    "on_accent": "#FFFFFF"
+  },
+  "typography": {
+    "font_family_heading": "Outfit, sans-serif",
+    "font_family_body": "DM Sans, sans-serif",
+    "font_family_telemetry": "JetBrains Mono, monospace",
+    "scale_px": {
+      "display": 52,
+      "h1": 40,
+      "h2": 28,
+      "h3": 20,
+      "body": 16,
+      "caption": 14
+    }
+  },
+  "entry_surfaces": {
+    "/": "clinical hero with live ECG pulse banner, hardware integration status badge, and dual-role login/register gateway",
+    "/login": "split branded telemetry portal — system architectural telemetry showcase left, clinical auth form right",
+    "/register": "split branded registration — IoT ESP32 AD8232 node capabilities left, role selection & profile form right"
+  },
+  "visual_enhancers": {
+    "ecg_oscilloscope_grid": "SVG 20px grid background with millivolt/millisecond subdivision markers (small square 0.04s, large square 0.20s)",
+    "phosphor_glow": "filter: drop-shadow(0px 0px 8px rgba(0, 242, 254, 0.45)) on real-time canvas waveforms",
+    "simulated_vs_hardware_badge": "High-contrast distinct indicator with pulsing amber indicator for SIMULATED and emerald beacon for LIVE ESP32 SENSOR",
+    "telemetry_readout": "High-legibility monospace readout with max/min/average cardiac intervals (PR, QRS, QT) and beats per minute"
+  },
+  "grids_and_layouts": {
+    "patient_dashboard": {
+      "mode": "Mode B Dense Clinical Grid",
+      "layout": "grid grid-cols-1 lg:grid-cols-12 gap-6",
+      "areas": {
+        "live_oscilloscope": "col-span-12 lg:col-span-8 bg-[#070E18] border border-[#213248] rounded-xl p-6",
+        "session_recorder": "col-span-12 lg:col-span-4 bg-[#121D2B] border border-[#213248] rounded-xl p-6",
+        "comparison_modal_or_tray": "col-span-12 bg-[#121D2B] border border-[#213248] rounded-xl p-6",
+        "recording_history_table": "col-span-12 bg-[#121D2B] border border-[#213248] rounded-xl p-6"
+      }
+    },
+    "doctor_dashboard": {
+      "mode": "Triage & Patient Monitor Matrix",
+      "layout": "grid grid-cols-1 lg:grid-cols-12 gap-6",
+      "areas": {
+        "patient_directory": "col-span-12 lg:col-span-4 bg-[#121D2B] border border-[#213248] rounded-xl p-6",
+        "patient_detail_telemetry": "col-span-12 lg:col-span-8 bg-[#070E18] border border-[#213248] rounded-xl p-6",
+        "trend_analytics_bpm": "col-span-12 lg:col-span-6 bg-[#121D2B] border border-[#213248] rounded-xl p-6",
+        "lead_quality_distribution": "col-span-12 lg:col-span-6 bg-[#121D2B] border border-[#213248] rounded-xl p-6"
+      }
+    }
+  },
+  "motion": {
+    "ecg_sweep": "smooth 60fps HTML5 Canvas requestAnimationFrame loop with decaying trace history buffer",
+    "cardiac_pulse": "CSS keyframe pulse animation tied to detected R-peak timestamp",
+    "recording_countdown": "circular progress stroke offset transition for 15s sampling duration",
+    "page_transitions": "opacity and slight y-translation (10px) with motion/react"
+  },
+  "accessibility": {
+    "contrast_standard": "APCA & WCAG AA compliant (minimum 4.5:1 for body copy and metrics)",
+    "reduced_motion": "prefers-reduced-motion fallback switches moving oscilloscope sweep to static snapshot canvas with manual scrub bar",
+    "screen_reader": "aria-live='polite' announcements on new 15-second recording capture completion and abnormal BPM flags"
+  },
+  "image_urls": [
+    {
+      "category": "hero_doctor_review",
+      "description": "Doctor examining clinical telemetry monitor and cardiac stress data",
+      "url": "https://images.unsplash.com/photo-1688565631550-ff8aa569f71a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxkb2N0b3IlMjBleGFtaW5pbmclMjBwYXRpZW50JTIwbWVkaWNhbCUyMG1vbml0b3J8ZW58MHx8fHwxNzkyOTE3OTczfDA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "cardiology_stress_test",
+      "description": "Patient undergoing ECG telemetry monitoring in a clinic",
+      "url": "https://images.pexels.com/photos/8460226/pexels-photo-8460226.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "category": "telehealth_consultation",
+      "description": "Doctor consulting patient with digital health telemetry tools",
+      "url": "https://images.pexels.com/photos/7580260/pexels-photo-7580260.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "component_path": {
+    "app_shell": "/app/frontend/src/App.tsx",
+    "css_theme_entry": "/app/frontend/src/index.css",
+    "patient_dashboard": "/app/frontend/src/pages/PatientDashboard.tsx",
+    "doctor_dashboard": "/app/frontend/src/pages/DoctorDashboard.tsx",
+    "auth_portal": "/app/frontend/src/pages/Auth.tsx",
+    "ecg_canvas_monitor": "/app/frontend/src/components/telemetry/EcgOscilloscope.tsx",
+    "ecg_comparison_modal": "/app/frontend/src/components/telemetry/EcgCompareModal.tsx",
+    "patient_card": "/app/frontend/src/components/telemetry/PatientCard.tsx",
+    "nav_bar": "/app/frontend/src/components/Navbar.tsx"
+  },
+  "instructions_to_main_agent": [
+    "Implement full role-based authentication (Patient & Doctor) using session cookie flow supported by FastAPI backend and React frontend.",
+    "Build realistic PQRST mathematical simulation for ECG: P-wave (0.15mV), PR-interval (160ms), Q-wave (-0.15mV), R-peak (1.2mV sharp), S-wave (-0.25mV), ST-segment (80ms), T-wave (0.3mV), with configurable noise and heart rate (60-100 BPM).",
+    "CRITICAL: Clearly flag simulated data vs real device data. Provide a prominent 'DATA SOURCE: SIMULATED (SYNTHETIC LEAD II)' or 'DATA SOURCE: HARDWARE ESP32+AD8232' badge with amber/emerald indicators.",
+    "Provide 15-second recording functionality with live progress bar, saving timestamp, avg/min/max BPM, signal quality (Excellent/Good/Artifact Noise), and raw waveform JSON array to the patient's history in MongoDB.",
+    "Implement ECG Waveform Comparison feature: allow the user to select any past recording and view it side-by-side or overlaid with the latest recording, highlighting differences in Heart Rate and Waveform morphometry.",
+    "Doctor Dashboard must allow assigning patients by email, viewing patient cards, opening individual telemetry views, inspecting trend charts of BPM and recording quality over time using Recharts, and reviewing full recording archives.",
+    "Future Phase accommodation: include disabled/coming-soon nav items or tabs for 'AI Cardiac Copilot (Phase 2)' and 'Gen-AI Diagnostic Assistant' with polished tooltip explanation so architecture shows forward compatibility.",
+    "Ensure every interactive element (buttons, tabs, inputs, compare triggers, download report button, patient cards) contains explicit data-testid attributes for testing."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "Never apply universal transition like 'transition: all' which causes jitter on SVG/Canvas graphs.",
+    "Never center-align the whole app container; keep clinical telemetry left/grid aligned.",
+    "Use JetBrains Mono or monospace font for all numeric vitals, timestamps, and electrical voltage labels (mV, ms, bpm).",
+    "Never use raw transparent backgrounds for dropdowns, popovers, or floating headers — always use semi-opaque clinical slate backgrounds with backdrop blur."
+  ]
+}
